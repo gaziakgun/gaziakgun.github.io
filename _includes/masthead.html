@@ -1,0 +1,3 @@
+<header><nav aria-label="Main">
+{% for link in site.data.navigation.main %}<a href="{{ link[1] }}"{% if page.url == link[1] %} aria-current="page"{% endif %}>{{ link[0] }}</a>{% endfor %}
+</nav></header>

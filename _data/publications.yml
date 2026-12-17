@@ -1,0 +1,488 @@
+- id: paper7
+  category: Journal Papers
+  date: '2026-05-20'
+  year: 2026
+  authors:
+  - Mehmet Sari
+  - Garip Genc
+  - Ismail Temiz
+  - Gazi Akgün
+  - Ahmet Sefer
+  title: Real-time warp and weft angle detection in fabrics using an oriented bounding box–based YOLOv8 deep learning model
+  venue: Textile Research Journal
+  doi: 10.1177/00405175261449432
+  orcid_match: true
+- id: paper8
+  category: Journal Papers
+  date: '2026-03-17'
+  year: 2026
+  authors:
+  - Gazi Akgün
+  title: 'Neuro-Adaptive Control for a Balance Board: Comparative Study with PID and LQR'
+  venue: Applied Sciences
+  doi: 10.3390/app16062890
+  volume: '16'
+  issue: '6'
+  page: '2890'
+  orcid_match: true
+- id: paper9
+  category: Journal Papers
+  date: '2026'
+  year: 2026
+  authors:
+  - Bora Demırcı
+  - Garıp Genç
+  - Ersın Toptaş
+  - Gazi Akgün
+  - Ahmet Sefer
+  title: Dynamic Analysis and Optimization of Cutting Tool Structure in Aluminum and PVC Profile CNC Machining Center
+  venue: IEEE Access
+  doi: 10.1109/access.2026.3749891
+  volume: '14'
+  page: 173585-173599
+  orcid_match: true
+- id: paper12
+  category: Journal Papers
+  date: '2025-11-21'
+  year: 2025
+  authors:
+  - Erkan Kaplanoglu
+  - Max Jordon
+  - Jeremy Bruce
+  - Gazi Akgün
+  title: Design and Evaluation of a Pneumatic-Actuated Active Balance Board for Sitting Postural Control
+  venue: Sensors
+  doi: 10.3390/s25237101
+  volume: '25'
+  issue: '23'
+  page: '7101'
+  orcid_match: true
+- id: paper6
+  category: Journal Papers
+  date: 2025-11
+  year: 2025
+  authors:
+  - Osman Ulkir
+  - Gazi Akgün
+  title: Fuzzy logic and taguchi approach for compressive strength prediction of ABS components fabricated by AM
+  venue: Journal of Thermoplastic Composite Materials
+  doi: 10.1177/08927057251344197
+  volume: '38'
+  issue: '11'
+  page: 4228-4255
+  orcid_match: true
+- id: orcid1
+  category: Journal Papers
+  date: 2025-10
+  year: 2025
+  authors:
+  - Ender Ersin Avcı
+  - Gazi Akgün
+  - Mehmet Esat Uygur
+  - Mine Gülden Polat
+  - İlkşan Demirbüken
+  title: 'Improving partial weight bearing compliance with a smart insole: Validity, reliability, and feasibility study'
+  venue: Foot and Ankle Surgery
+  doi: 10.1016/j.fas.2025.04.007
+  volume: '31'
+  issue: '7'
+  page: 645-651
+  orcid_match: true
+- id: ref1047852bonviewswt52025659
+  category: Journal Papers
+  date: '2025-05-27'
+  year: 2025
+  authors:
+  - Erdem Erdemir
+  - Erkan Kaplanoglu
+  - Cihan Uyanik
+  - Gazi Akgün
+  title: Motion Trajectory Estimation for Hand Grasping States Using a Deep Learning Approach
+  venue: Smart Wearable Technology
+  doi: 10.47852/bonviewswt52025659
+  volume: '1'
+  page: A5
+  PDF: https://ojs.bonviewpress.com/index.php/SWT/article/download/5659/1428
+  Paper: https://ojs.bonviewpress.com/index.php/SWT/article/view/5659
+  orcid_match: true
+- id: ref101109southeastcon56624202510971471
+  category: Conference Papers
+  date: '2025-03-22'
+  year: 2025
+  authors:
+  - Gazi Akgün
+  - Jason McDowell
+  - Brenden Lippard
+  - Erkan Kaplanoglu
+  title: Sensor-Driven Control Algorithms for Active and Passive Hand Rehabilitation in Mirror Therapy
+  venue: SoutheastCon 2025
+  doi: 10.1109/southeastcon56624.2025.10971471
+  page: 1111-1116
+  orcid_match: true
+- id: ref101002pat70103
+  category: Journal Papers
+  date: 2025-02
+  year: 2025
+  authors:
+  - Osman Ulkir
+  - Gazi Akgün
+  - Arif Karadag
+  title: Mechanical Behavior Prediction of 3D‐Printed PLA/Wood Composites Using Artificial Neural Network and Fuzzy Logic
+  venue: Polymers for Advanced Technologies
+  doi: 10.1002/pat.70103
+  volume: '36'
+  issue: '2'
+  orcid_match: true
+- id: paper3
+  category: Journal Papers
+  date: '2024-12-06'
+  year: 2024
+  authors:
+  - Gazi Akgün
+  - Erkan Kaplanoglu
+  - Gokhan Erdemir
+  title: Neuroadaptive Control of a Continuum Robot for Finger Rehabilitation
+  venue: Actuators
+  doi: 10.3390/act13120500
+  volume: '13'
+  issue: '12'
+  page: '500'
+  orcid_match: true
+- id: paper4
+  category: Journal Papers
+  date: 2024-07
+  year: 2024
+  authors:
+  - Gazi Akgün
+  - Osman Ulkir
+  title: Prediction surface roughness of 3D printed parts using genetic algorithm optimized hybrid learning model
+  venue: Journal of Thermoplastic Composite Materials
+  doi: 10.1177/08927057241243364
+  volume: '37'
+  issue: '7'
+  page: 2225-2245
+  orcid_match: true
+- id: paper0
+  category: Journal Papers
+  date: '2024-05-31'
+  year: 2024
+  authors:
+  - Sercan Doğukan Yıldız
+  - Gazi Akgün
+  - Dilek Gunal
+  - Erkan Kaplanoğlu
+  - Caner Akuner
+  - Ümit Şehirli
+  title: Developing a wearable device for upper extremity tremors
+  venue: Marmara Medical Journal
+  doi: 10.5472/marumj.1483038
+  volume: '37'
+  issue: '2'
+  page: 157-165
+  PDF: https://dergipark.org.tr/en/download/article-file/3925824
+  Paper: https://dergipark.org.tr/en/pub/marumj/article/1483038
+  orcid_match: true
+- id: ref101007s1166502409291z
+  category: Journal Papers
+  date: 2024-05
+  year: 2024
+  authors:
+  - Osman Ulkir
+  - Gazi Akgün
+  title: Prediction of Flexural Strength with Fuzzy Logic Approach for Fused Deposition Modeling of Polyethylene Terephthalate Glycol Components
+  venue: Journal of Materials Engineering and Performance
+  doi: 10.1007/s11665-024-09291-z
+  volume: '33'
+  issue: '9'
+  page: 4367-4376
+  Paper: https://link.springer.com/article/10.1007/s11665-024-09291-z
+  orcid_match: true
+- id: ref101109southeastcon52093202410500254
+  category: Conference Papers
+  date: '2024-03-15'
+  year: 2024
+  authors:
+  - Erkan Kaplanoglu
+  - Gazi Akgün
+  - Gokhan Erdemir
+  - Thomas Platt
+  title: Design and PID Control of Tendon-Driven Continuum Robot for Finger Rehabilitation
+  venue: SoutheastCon 2024
+  doi: 10.1109/southeastcon52093.2024.10500254
+  page: 681-685
+  orcid_match: false
+- id: ref101109southeastcon52093202410500296
+  category: Conference Papers
+  date: '2024-03-15'
+  year: 2024
+  authors:
+  - Nafiseh Ghaffar Nia
+  - Erkan Kaplanoglu
+  - Ahad Nasab
+  - Gazi Akgün
+  title: 'Enhancing Prosthetic Hand Control: A Study on IMU Sensor-Based Machine Learning for Precise Hand Orientation Classification'
+  venue: SoutheastCon 2024
+  doi: 10.1109/southeastcon52093.2024.10500296
+  page: 668-674
+  orcid_match: false
+- id: orcid3
+  category: Conference Papers
+  date: '2023-10-11'
+  year: 2023
+  authors:
+  - Şehrinaz DurmuŞ
+  - Uğur Demİr
+  - Gazi Akgün
+  - Alper Yildirim
+  title: Investigation of UWB-IMU Sensor Fusion for Indoor Navigation with DoE
+  venue: 2023 Innovations in Intelligent Systems and Applications Conference (ASYU)
+  doi: 10.1109/asyu58738.2023.10296828
+  page: 1-6
+  orcid_match: true
+- id: paper2
+  category: Journal Papers
+  date: 2023-10
+  year: 2023
+  authors:
+  - Osman Ulkir
+  - Gazi Akgün
+  title: Predicting and optimising the surface roughness of additive manufactured parts using an artificial neural network model and genetic algorithm
+  venue: Science and Technology of Welding and Joining
+  doi: 10.1080/13621718.2023.2200572
+  volume: '28'
+  issue: '7'
+  page: 548-557
+  orcid_match: true
+- id: orcid0
+  category: Journal Papers
+  date: 2023-10
+  year: 2023
+  authors:
+  - Semih Gülüm
+  - Seçilay Kutal
+  - Kader Cesur Aydin
+  - Gazi Akgün
+  - Aleyna Akdağ
+  title: Effect of data size on tooth numbering performance via artificial intelligence using panoramic radiographs
+  venue: Oral Radiology
+  doi: 10.1007/s11282-023-00689-4
+  volume: '39'
+  issue: '4'
+  page: 715-721
+  orcid_match: true
+- id: paper14
+  category: Journal Papers
+  date: '2023-09-30'
+  year: 2023
+  authors:
+  - Bora DEMİRCİ
+  - Uğur DEMİR
+  - Gazi Akgün
+  - Alper YILDIRIM
+  - Caner AKUNER
+  title: Multi System Level Driving Scenarious Based Topology Optimization of Bracket Design for 2 DoF Vehicle Simulator
+  venue: International Journal of Automotive Science and Technology
+  doi: 10.30939/ijastech..1244113
+  volume: '7'
+  issue: '3'
+  page: 248-258
+  PDF: https://dergipark.org.tr/en/download/article-file/2924385
+  Paper: https://dergipark.org.tr/en/pub/ijastech/article/1244113
+  orcid_match: true
+- id: ref101109access20233276885
+  category: Journal Papers
+  date: '2023'
+  year: 2023
+  authors:
+  - Ugur Demir
+  - Gazi Akgün
+  - Mustafa Caner Akuner
+  - Majid Pourkarimi
+  - Omer Akgun
+  - Tahir Cetin Akinci
+  title: An Innovative Approach to Electrical Motor Geometry Generation Using Machine Learning and Image Processing Techniques
+  venue: IEEE Access
+  doi: 10.1109/access.2023.3276885
+  volume: '11'
+  page: 48651-48666
+  orcid_match: true
+- id: ref101109access20233266326
+  category: Journal Papers
+  date: '2023'
+  year: 2023
+  authors:
+  - Uğur Demir
+  - Gazi Akgün
+  - Mustafa Caner Aküner
+  - Bora Demirci
+  - Omer Akgun
+  - Tahir Cetin Akinci
+  title: Feature Extraction and NN-Based Enhanced Test Maneuver Deployment for 2 DoF Vehicle Simulator
+  venue: IEEE Access
+  doi: 10.1109/access.2023.3266326
+  volume: '11'
+  page: 36218-36232
+  orcid_match: true
+- id: orcid2
+  category: Journal Papers
+  date: '2023'
+  year: 2023
+  authors:
+  - Uğur Demir
+  - Gazi Akgün
+  - Sitki Kocaoğlu
+  - Md. Erhan Okay
+  - Ahmed Majid Heydar
+  - Erhan Akdogan
+  - Alper Yildirim
+  - Sevdenur Yazi
+  - Bora Demirci
+  - Erkan Kaplanoglu
+  title: Comparative Design Improvement of the Growing Rod for the Scoliosis Treatment Considering the Mechanical Complications
+  venue: IEEE Access
+  doi: 10.1109/access.2023.3268147
+  volume: '11'
+  page: 40107-40120
+  orcid_match: true
+- id: orcid4
+  category: Conference Papers
+  date: '2022-12-29'
+  year: 2022
+  authors:
+  - Bora Demirci
+  - Uğur Demir
+  - Gazi Akgün
+  - Alper Yıldırım
+  - Mesutcan Özkan
+  - Mustafa Caner Aküner
+  title: Neural Network and IoT-based Test Maneuver Deployment for 2 DoF Vehicle Simulator
+  venue: 2022 International Conference on Artificial Intelligence of Things (ICAIoT)
+  doi: 10.1109/icaiot57170.2022.10121850
+  page: 1-6
+  orcid_match: true
+- id: paper10
+  category: Journal Papers
+  date: '2022-12-28'
+  year: 2022
+  authors:
+  - Gazi Akgün
+  - Ömer AKGÜN
+  title: EEG İşaretlerinin Hilbert Huang Dönüşümü ve Sınıflandırılması
+  venue: Afyon Kocatepe University Journal of Sciences and Engineering
+  doi: 10.35414/akufemubid.1145857
+  volume: '22'
+  issue: '6'
+  page: 1323-1333
+  PDF: https://dergipark.org.tr/tr/download/article-file/2546768
+  Paper: https://dergipark.org.tr/tr/pub/akufemubid/article/1145857
+  orcid_match: true
+- id: paper5
+  category: Journal Papers
+  date: '2022-10-09'
+  year: 2022
+  authors:
+  - Erkan Kaplanoglu
+  - Gazi Akgün
+  title: Data-Driven Predictive Control of Exoskeleton for Hand Rehabilitation with Subspace Identification
+  venue: Sensors
+  doi: 10.3390/s22197645
+  volume: '22'
+  issue: '19'
+  page: '7645'
+  orcid_match: true
+- id: paper1
+  category: Journal Papers
+  date: '2022-09-01'
+  year: 2022
+  authors:
+  - Eren TİMURTAŞ
+  - Gazi Akgün
+  - Ender Ersin AVCI
+  - Neslihan KARABACAK
+  - Gökçe KARTAL
+  - Mine Gülden POLAT
+  - İlkşan DEMİRBÜKEN
+  title: Üç Boyutlu Yazıcı ile Kuğu Boynu Deformitesi için Kişiye Özgü Parmak Ortez Üretimi ve Kullanıcı Memnuniyeti
+  venue: Online Türk Sağlık Bilimleri Dergisi
+  doi: 10.26453/otjhs.981590
+  volume: '7'
+  issue: '3'
+  page: 340-345
+  Paper: https://dergipark.org.tr/tr/pub/otjhs/article/981590
+  orcid_match: true
+- id: paper11
+  category: Journal Papers
+  date: '2022-01-30'
+  year: 2022
+  authors:
+  - Hayri MUTLU
+  - Caner AKUNER
+  - Gazi Akgün
+  title: An Intelligent Machine Condition Monitoring Model for Servo Systems
+  venue: Balkan Journal of Electrical and Computer Engineering
+  doi: 10.17694/bajece.1018947
+  volume: '10'
+  issue: '1'
+  page: 23-29
+  PDF: https://dergipark.org.tr/en/download/article-file/2062978
+  Paper: https://dergipark.org.tr/en/pub/bajece/article/1018947
+  orcid_match: true
+- id: ref1047577techniumv2i72122
+  category: Journal Papers
+  date: '2020-11-30'
+  year: 2020
+  authors:
+  - Osman Ulkir
+  - Gazi Akgün
+  - Ersin Toptas
+  - Erkan Kaplanoglu
+  title: Design and myoelectric control of an active orthosis device using finite state machine algorithm
+  venue: 'Technium: Romanian Journal of Applied Sciences and Technology'
+  doi: 10.47577/technium.v2i7.2122
+  volume: '2'
+  issue: '7'
+  page: 286-296
+  orcid_match: true
+- id: paper13
+  category: Journal Papers
+  date: 2020-02
+  year: 2020
+  authors:
+  - Gazi Akgün
+  - Ahmet Emre Cetin
+  - Erkan Kaplanoglu
+  title: Exoskeleton design and adaptive compliance control for hand rehabilitation
+  venue: Transactions of the Institute of Measurement and Control
+  doi: 10.1177/0142331219874976
+  volume: '42'
+  issue: '3'
+  page: 493-502
+  orcid_match: true
+- id: ref1024846v28i2y201907
+  category: Journal Papers
+  date: '2019-07-03'
+  year: 2019
+  authors:
+  - Osman ULKIR
+  - Gazi Akgün
+  - Erkan KAPLANOGLU
+  title: Real-Time Implementation of Data-Driven Predictive Controller for an Artificial Muscle
+  venue: Studies in Informatics and Control
+  doi: 10.24846/v28i2y201907
+  volume: '28'
+  issue: '2'
+  Paper: https://sic.ici.ro/vol-28-no-2-2019/real-time-implementation-of-data-driven-predictive-controller-for-an-artificial-muscle/
+  orcid_match: true
+- id: ref101109ebbt20188391461
+  category: Conference Papers
+  date: 2018-04
+  year: 2018
+  authors:
+  - Osman Ulkir
+  - Gazi Akgün
+  - Erkan Kaplanoglu
+  title: Mechanical design and analysis of a pneumatic ankle foot orthosis
+  venue: 2018 Electric Electronics, Computer Science, Biomedical Engineerings' Meeting (EBBT)
+  doi: 10.1109/ebbt.2018.8391461
+  page: 1-4
+  orcid_match: true

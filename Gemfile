@@ -1,9 +1,3 @@
-source 'https://rubygems.org'
-gem 'jekyll', '~> 4.4'
-gem 'al_folio_core', '1.0.15'
-gem 'bibtex-ruby'
-gem 'jekyll-sitemap'
-gem 'webrick'
-gem 'csv'
-gem 'base64'
-gem 'bigdecimal'
+source "https://rubygems.org"
+gem "jekyll", "~> 4.3.4"
+gem "webrick"

@@ -1,30 +1,28 @@
 ---
-layout: page
-permalink: /research/
 title: Research
+permalink: /research/
 ---
-## Autonomous and Intelligent Systems
+How should a robot act when its information is incomplete or its dynamics change? I study this question in connected vehicles and rehabilitation devices.
 
-I study how sensing, planning and feedback connect a robot’s decisions to its physical movements.
+## Connected mobility and cooperative perception
+{: #mobility }
 
-## Connected Mobility and V2X
+A roadside sensor can see traffic that a vehicle cannot. By the time a message reaches the vehicle, the scene may have changed. I study how intelligent autonomous systems can use these shared observations in planning and control, including when a vehicle needs to yield to emergency traffic.
 
-Vehicle-to-everything communication lets vehicles share observations with roadside equipment. I am interested in what happens when those observations arrive late.
+{% include media.html topic="mobility" %}
 
-## Cooperative Robotics and Distributed Intelligence
+## Adaptive control and artificial intelligence
+{: #control }
 
-How can robots with partial information agree on a safe action? I study distributed intelligence and control in cooperative systems.
+A controller that works well under one load may respond differently under another. I study how neural networks and feedback can work together to adapt to changing dynamics. My work on a [balance board](/publications/#paper8) examines this problem in a physical system.
 
-## Intelligent and Adaptive Control
+{% include media.html topic="control" %}
 
-I explore neuro-adaptive and safety-critical control for systems whose dynamics change during operation.
+## Biomechatronics and rehabilitation robotics
+{: #robotics }
 
-## Biomechatronics and Rehabilitation Robotics
+A continuum robot bends along its length. For finger rehabilitation, the challenge is to guide that bending while allowing the user to contribute to the movement. My work includes [neuroadaptive control of a continuum robot](/publications/#paper3) and [data-driven predictive control of an exoskeleton](/publications/#paper5).
 
-My interests include continuum robots, hand exoskeletons and the relationship between assistance and voluntary movement.
+{% include media.html topic="robotics" %}
 
-## Artificial Intelligence and Machine Learning
-
-I study ways to use experimental data to predict motion and inform feedback control.
-
-[Explore research projects →](/projects/)
+[Research projects](/projects/) · [Publications](/publications/)

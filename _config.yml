@@ -1,27 +1,11 @@
 title: Gazi Akgün
+locale: en-US
 url: https://gaziakgun.github.io
 baseurl: ""
-theme: al_folio_core
-plugins: [al_folio_core, jekyll-sitemap]
 collections:
   projects:
-    output: true
-  news:
     output: false
 defaults:
   - scope: {path: ""}
-    values: {layout: default}
-  - scope: {path: "", type: projects}
-    values: {layout: project}
-exclude: [ACADEMIC_WEBSITE_GUIDE.md, CONTENT_CHECKLIST.md, LICENSE, Gemfile, Gemfile.lock, test.py]
-al_folio:
-  api_version: 1
-  style_engine: tailwind
-  tailwind:
-    version: 4.1.18
-    preflight: false
-    css_entry: assets/tailwind/app.css
-  distill:
-    engine: distillpub-template
-    source: al-org-dev/distill-template#al-folio
-    allow_remote_loader: false
+    values: {layout: archive, author_profile: true}
+exclude: [Gemfile, Gemfile.lock, LICENSE, LICENSE-academicpages, README.md, test.py, tools, vendor]

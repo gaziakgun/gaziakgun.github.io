@@ -1,0 +1,6 @@
+{% for item in site.data.media[include.topic] %}
+<figure>
+{% if item.video %}<video controls preload="metadata" src="{{ item.video }}" aria-label="{{ item.alt | escape }}"></video>{% else %}<img src="{{ item.image }}" alt="{{ item.alt | escape }}">{% endif %}
+<figcaption>{{ item.caption | escape }}</figcaption>
+</figure>
+{% endfor %}

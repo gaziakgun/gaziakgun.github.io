@@ -1,3 +1,0 @@
-{% assign list = site.projects | sort:'order' %}
-<div class="grid">{% for pr in list %}{% if include.featured and pr.featured != true %}{% continue %}{% endif %}
-<a class="card" href="{{pr.url}}"><img alt="" src="{% if pr.image %}{{pr.image | escape}}{% else %}/assets/{{pr.order}}.svg{% endif %}">{% if page.title=="Research projects" %}<h2 class="sub">{% else %}<h3>{% endif %}{{pr.title}} <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M2 10L10 2M3 2H10V9"/></svg>{% if page.title=="Research projects" %}</h2>{% else %}</h3>{% endif %}<div>{{pr.description | default:pr.question | escape}}</div></a>{% endfor %}</div>

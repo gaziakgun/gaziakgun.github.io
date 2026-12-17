@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: archive
 permalink: /cv/
 title: Curriculum vitae
 ---
@@ -34,8 +34,8 @@ At UTC I teach Control System Technology, Integrated Manufacturing System II and
 
 Robotics, distributed intelligence, adaptive control and rehabilitation engineering.
 
-## Selected publications
+[Publications](/publications/) · [Projects](/projects/)
 
-{% include papers.html selected=true %}
+## Contact
 
-[Research software](/software/) · [Contact](/contact/)
+[{{ site.data.profile.email }}](mailto:{{ site.data.profile.email }}) · [423-425-5206](tel:+14234255206)

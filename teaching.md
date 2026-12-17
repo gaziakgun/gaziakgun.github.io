@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: archive
 permalink: /teaching/
 title: Teaching
 ---
@@ -18,8 +18,4 @@ Robotics, feedback control, machine learning and connected autonomous systems.
 Undergraduate teaching included Artificial Intelligence, Digital Control Systems, Process Control, Robotics, Image Processing, Programmable Logic Controllers, Digital Electronics and Design.
 
 Graduate teaching included Adaptive Control and Data-Driven Predictive Control. I supervised senior design teams and master’s and doctoral theses.
-
-## Educational materials
-
-No public entries listed.
 
