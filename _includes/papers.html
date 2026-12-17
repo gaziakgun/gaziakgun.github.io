@@ -1,0 +1,6 @@
+{% unless include.selected %}
+<p>This bibliography includes verified Crossref records. See <a href="https://scholar.google.com/citations?user=yBr-dtMAAAAJ&amp;hl=en">Google Scholar</a> for the broader list.</p>
+{% for field in site.data.filters %}<label>{{field[1]}} <select id="{{field[0]}}"><option value="">All</option>{% assign values = site.data.papers | map:field[0] | uniq %}{% for v in values %}<option>{{v}}</option>{% endfor %}</select></label>{% endfor %}
+<span role="status"></span>
+{% endunless %}
+{% for p in site.data.papers %}{% if include.selected and p.selected != 'yes' %}{% continue %}{% endif %}{% include record.html p=p %}{% endfor %}

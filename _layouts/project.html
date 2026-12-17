@@ -1,0 +1,13 @@
+---
+layout: page
+---
+{% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}
+<h2>Research problem</h2>{{page.question}}
+<h2>Objective</h2>{{page.objective}}
+{{content}}
+{% if page.image %}<img src="{{page.image}}" alt="{{page.alt | escape}}">{% endif %}
+{% if page.video %}<a href="{{page.video}}">Research video</a>{% endif %}
+{% if page.software %}<p><a href="{{page.software}}">Research software</a></p>{% endif %}
+{% if page.papers.size > 0 %}<h2>Related publications</h2>{% for p in site.data.papers %}{% if page.papers contains p.id %}{% include record.html p=p %}{% endif %}{% endfor %}{% endif %}
+<details><summary>Study details</summary>
+{% for f in site.data.sections %}<h3>{{f[1]}}</h3>{{ page[f[0]] | default: 'No public details listed.' | markdownify }}{% endfor %}</details>

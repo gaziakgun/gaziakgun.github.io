@@ -1,0 +1,18 @@
+- name: Emergency vehicle yielding
+  description: A V2X coordinator for the Autoware vehicle runtime.
+  links:
+    Repository: https://github.com/gaziakgun/cuip_v2x_emergency_yield
+- name: Test message generator
+  description: Simulated Signal Request Messages and Basic Safety Messages for testing the coordinator.
+  links:
+    Repository: https://github.com/gaziakgun/fake_srm_ws
+- name: Autoware Bag Evaluation GUI
+  description: A Qt interface for reviewing ROS 2 recordings, plotting vehicle metrics and exploring map heatmaps.
+  links:
+    Repository: https://github.com/gaziakgun/CUIP-ADS-evaluation-gui
+    Documentation: https://github.com/gaziakgun/CUIP-ADS-evaluation-gui#readme
+- name: V2I roadside unit monitor
+  description: A graphical monitor for decoded vehicle-to-infrastructure messages in ROS.
+  links:
+    Repository: https://github.com/gaziakgun/v2i_rsu_monitor
+    Documentation: https://github.com/gaziakgun/v2i_rsu_monitor#readme

@@ -1,0 +1,1 @@
+{% assign updates = site.news | sort:'date' | reverse %}{% for n in updates limit:include.count %}<article><small>{{n.date | date:'%B %Y'}} · {{n.category}}</small>{{n.content}}</article>{% endfor %}

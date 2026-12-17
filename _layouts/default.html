@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{% assign me = site.data.profile %}{% capture title %}{{page.title | escape}} · Gazi Akgün, Ph.D.{% endcapture %}
+<title>{{title}}</title>
+<link rel="canonical" href="{{page.url | absolute_url}}">
+<meta name="description" content="{{title}} | Robotics and intelligent control at the University of Tennessee at Chattanooga.">
+<meta property="og:title" content="{{title}}"><meta property="og:type" content="website"><meta property="og:url" content="{{page.url | absolute_url}}">
+<meta property="og:description" content="Robotics, intelligent control and biomechatronics at UTC">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gazi Akgün","jobTitle":{{me.role | jsonify}},"url":"{{site.url}}","affiliation":{"@type":"CollegeOrUniversity","name":"University of Tennessee at Chattanooga"},"sameAs":["{{me.links.ORCID}}","{{me.links.GitHub}}","{{me.links.LinkedIn}}","https://scholar.google.com/citations?user=yBr-dtMAAAAJ&hl=en"]}</script>
+{% if page.paper %}<meta name="citation_title" content="{{page.title | escape}}">
+{% assign authors = page.paper.author | split:' and ' %}{% for a in authors %}<meta name="citation_author" content="{{a | escape}}">{% endfor %}
+<meta name="citation_publication_date" content="{{page.paper.year}}">
+{% if page.paper.journal %}<meta name="citation_journal_title" content="{{page.paper.journal | escape}}">{% endif %}
+{% if page.paper.doi %}<meta name="citation_doi" content="{{page.paper.doi}}">{% endif %}
+{% if page.paper.pdf %}<meta name="citation_pdf_url" content="{{page.paper.pdf | absolute_url}}">{% endif %}{% endif %}
+<script>document.documentElement.dataset.mode=localStorage.mode||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')</script>
+<link rel="stylesheet" href="/assets/site.css"><script defer src="/assets/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap bar">
+<a class="brand" href="/">GA<span>.</span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav">
+{% assign tabs='Home,Research,Publications,Projects,Software,CV' | split:',' %}{% for tab in tabs %}{% capture path %}/{% unless tab=='Home' %}{{tab | downcase}}/{% endunless %}{% endcapture %}<a href="{{path}}" {% if page.url==path %}aria-current="page"{% endif %}>{{tab}}</a>{% endfor %}
+<details id="more"><summary>More ⌄</summary><div>{% for s in site.data.more %}<a href="/{{s[0]}}/">{{s[1]}}</a>{% endfor %}</div></details></nav>
+<button id="mode" aria-label="Toggle dark mode"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></button></div></header>
+<main id="main" class="wrap {% if page.url != '/' %}inner{% endif %}">{% if page.paper %}<h1>{{page.title | escape}}</h1>{% endif %}{{content}}</main>
+<footer class="wrap">Gazi Akgün, Ph.D. &nbsp; · &nbsp; <a href="/contact/">Contact</a></footer></body></html>
