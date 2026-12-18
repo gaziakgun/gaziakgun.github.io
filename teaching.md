@@ -9,9 +9,8 @@ Robotics, feedback control, machine learning and connected autonomous systems.
 
 ## University of Tennessee at Chattanooga
 
-- ETME 4210 · Integrated Manufacturing System II (Spring)
-- ETME 3110 · Control System Technology (Spring)
 - ETME 1100 · Electric Electronic Circuits (Fall)
+- ETME 3230 . Industrial Programming & Networking (Spring)
 
 ## Marmara University
 
