@@ -17,7 +17,7 @@ I received my Ph.D. in Mechatronics Engineering from Marmara University in 2019.
 
 ## Recent publications
 
-{% assign recent = site.data.publications | sort: 'date' | reverse %}
+{% assign recent = site.data.publications | where_exp: 'p', 'p.category != "Patents and Registered Designs"' | sort: 'date' | reverse %}
 {% for p in recent limit:3 %}- [{{ p.title }}](/publications/#{{ p.id }}) · *{{ p.venue }}*, {{ p.year }}
 {% endfor %}
 
