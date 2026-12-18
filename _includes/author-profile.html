@@ -4,6 +4,6 @@
 <div><strong>{{ site.title }}, Ph.D.</strong>
 {{ p.role }}<br>University of Tennessee at Chattanooga
 <div class="place">Chattanooga, TN, USA</div></div>
-<div class="links"><a href="mailto:{{ p.email }}">Email</a>
-{% for item in p.links %}<a href="{{ item[1] | escape }}">{{ item[0] }}</a>{% endfor %}</div>
+<div class="links"><a href="mailto:{{ p.email }}" target="_blank" rel="noopener noreferrer">Email</a>
+{% for item in p.links %}<a href="{{ item[1] | escape }}" target="_blank" rel="noopener noreferrer">{{ item[0] }}</a>{% endfor %}</div>
 </aside>
