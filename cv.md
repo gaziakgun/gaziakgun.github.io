@@ -15,6 +15,7 @@ Gazi Akgün, Ph.D. · Selected academic CV
 
 ## Previous appointments
 
+- Research Assistant Professor, CUIP, UTC (2025 - )
 - Visiting Assistant Professor, University of Tennessee at Chattanooga (2024–2025)
 - Assistant Professor, Marmara University (2021–2026)
 - Adjunct Faculty, Marmara University (2016–2021)
@@ -28,11 +29,12 @@ Gazi Akgün, Ph.D. · Selected academic CV
 
 ## Teaching
 
-At UTC I teach Control System Technology, Integrated Manufacturing System II and Electric Electronic Circuits. At Marmara University I taught robotics, adaptive control and data-driven predictive control, and supervised graduate theses.
+At UTC, I teach Industrial Programming & Networking and Electric Electronic Circuits. 
+At Marmara University, I taught undergraduate- and graduate-level courses such as artificial intelligence, Discrete Control Systems, Industrial Control Systems, Adaptive Control, and Data-Driven Predictive Control, and supervised graduate theses.
 
 ## Research
 
-Robotics, distributed intelligence, adaptive control and rehabilitation engineering.
+Connected Autonomous Vehicles, Robotics, distributed intelligence, adaptive control and rehabilitation engineering.
 
 [Publications](/publications/) · [Projects](/projects/)
 
