@@ -486,3 +486,33 @@
   doi: 10.1109/ebbt.2018.8391461
   page: 1-4
   orcid_match: true
+- id: patent-us-d1144901
+  category: Patents and Registered Designs
+  date: '2026-08-25'
+  year: 2026
+  authors:
+  - Erkan Kaplanoglu
+  - Gazi Akgün
+  - Ahad Nasab
+  - Sercan Dogukan Yildiz
+  - Umit Sehirli
+  - Mustafa Caner Aküner
+  title: 'Upper Extremity Tremor Control Device'
+  venue: 'United States Patent and Trademark Office'
+  patent_type: 'U.S. Design Patent'
+  patent_number: 'US D1,144,901 S'
+  Patent: https://patentsgazette.uspto.gov/week34/OG/html/1549-4/USD1144901-20260825.html
+- id: patent-tr-2022-007738
+  category: Patents and Registered Designs
+  date: '2023-07-21'
+  year: 2023
+  authors:
+  - Mustafa Caner Aküner
+  - Majid Pourkarimi
+  - Uğur Demir
+  - Gazi Akgün
+  title: 'Method for Estimating and Analyzing Rotor and Stator Geometries in Electric Motor Design Using an Artificial Neural Network'
+  venue: 'Turkish Patent and Trademark Office (TÜRKPATENT)'
+  patent_type: 'Granted Turkish Patent'
+  patent_number: 'TR 2022 007738'
+  Registry: https://www.turkpatent.gov.tr/arastirma-yap?form=patent
